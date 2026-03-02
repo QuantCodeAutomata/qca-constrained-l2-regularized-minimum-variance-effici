@@ -1,0 +1,312 @@
+{
+  "library_versions": {
+    "python": "3.12.12",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "skfolio": "0.6.0",
+    "scikit-learn": "1.5.1",
+    "scipy": "1.14.1",
+    "cvxpy": "1.7.5",
+    "matplotlib": "3.10.8",
+    "seaborn": "0.13.2"
+  },
+  "data_metadata": {
+    "n_observations": 8312,
+    "n_assets": 20,
+    "start_date": "1990-01-03 00:00:00",
+    "end_date": "2022-12-28 00:00:00"
+  },
+  "stacking_config": {
+    "base_estimators": [
+      "InverseVolatility",
+      "MeanRisk(CVaR)",
+      "HierarchicalRiskParity"
+    ],
+    "final_estimator": "MeanRisk(CVaR)",
+    "n_base_estimators": 3
+  },
+  "cv_metadata": {
+    "train_size": 252,
+    "test_size": 60,
+    "n_folds": 23,
+    "folds": [
+      {
+        "fold": 0,
+        "train_size": 252,
+        "test_size": 60,
+        "train_start": "2016-05-23 00:00:00",
+        "train_end": "2017-05-22 00:00:00",
+        "test_start": "2017-05-23 00:00:00",
+        "test_end": "2017-08-16 00:00:00",
+        "no_lookahead": true
+      },
+      {
+        "fold": 1,
+        "train_size": 252,
+        "test_size": 60,
+        "train_start": "2016-08-17 00:00:00",
+        "train_end": "2017-08-16 00:00:00",
+        "test_start": "2017-08-17 00:00:00",
+        "test_end": "2017-11-09 00:00:00",
+        "no_lookahead": true
+      },
+      {
+        "fold": 2,
+        "train_size": 252,
+        "test_size": 60,
+        "train_start": "2016-11-10 00:00:00",
+        "train_end": "2017-11-09 00:00:00",
+        "test_start": "2017-11-10 00:00:00",
+        "test_end": "2018-02-07 00:00:00",
+        "no_lookahead": true
+      },
+      {
+        "fold": 3,
+        "train_size": 252,
+        "test_size": 60,
+        "train_start": "2017-02-08 00:00:00",
+        "train_end": "2018-02-07 00:00:00",
+        "test_start": "2018-02-08 00:00:00",
+        "test_end": "2018-05-04 00:00:00",
+        "no_lookahead": true
+      },
+      {
+        "fold": 4,
+        "train_size": 252,
+        "test_size": 60,
+        "train_start": "2017-05-05 00:00:00",
+        "train_end": "2018-05-04 00:00:00",
+        "test_start": "2018-05-07 00:00:00",
+        "test_end": "2018-07-31 00:00:00",
+        "no_lookahead": true
+      },
+      {
+        "fold": 5,
+        "train_size": 252,
+        "test_size": 60,
+        "train_start": "2017-08-01 00:00:00",
+        "train_end": "2018-07-31 00:00:00",
+        "test_start": "2018-08-01 00:00:00",
+        "test_end": "2018-10-24 00:00:00",
+        "no_lookahead": true
+      },
+      {
+        "fold": 6,
+        "train_size": 252,
+        "test_size": 60,
+        "train_start": "2017-10-25 00:00:00",
+        "train_end": "2018-10-24 00:00:00",
+        "test_start": "2018-10-25 00:00:00",
+        "test_end": "2019-01-23 00:00:00",
+        "no_lookahead": true
+      },
+      {
+        "fold": 7,
+        "train_size": 252,
+        "test_size": 60,
+        "train_start": "2018-01-23 00:00:00",
+        "train_end": "2019-01-23 00:00:00",
+        "test_start": "2019-01-24 00:00:00",
+        "test_end": "2019-04-18 00:00:00",
+        "no_lookahead": true
+      },
+      {
+        "fold": 8,
+        "train_size": 252,
+        "test_size": 60,
+        "train_start": "2018-04-19 00:00:00",
+        "train_end": "2019-04-18 00:00:00",
+        "test_start": "2019-04-22 00:00:00",
+        "test_end": "2019-07-16 00:00:00",
+        "no_lookahead": true
+      },
+      {
+        "fold": 9,
+        "train_size": 252,
+        "test_size": 60,
+        "train_start": "2018-07-16 00:00:00",
+        "train_end": "2019-07-16 00:00:00",
+        "test_start": "2019-07-17 00:00:00",
+        "test_end": "2019-10-09 00:00:00",
+        "no_lookahead": true
+      },
+      {
+        "fold": 10,
+        "train_size": 252,
+        "test_size": 60,
+        "train_start": "2018-10-09 00:00:00",
+        "train_end": "2019-10-09 00:00:00",
+        "test_start": "2019-10-10 00:00:00",
+        "test_end": "2020-01-06 00:00:00",
+        "no_lookahead": true
+      },
+      {
+        "fold": 11,
+        "train_size": 252,
+        "test_size": 60,
+        "train_start": "2019-01-07 00:00:00",
+        "train_end": "2020-01-06 00:00:00",
+        "test_start": "2020-01-07 00:00:00",
+        "test_end": "2020-04-01 00:00:00",
+        "no_lookahead": true
+      },
+      {
+        "fold": 12,
+        "train_size": 252,
+        "test_size": 60,
+        "train_start": "2019-04-03 00:00:00",
+        "train_end": "2020-04-01 00:00:00",
+        "test_start": "2020-04-02 00:00:00",
+        "test_end": "2020-06-26 00:00:00",
+        "no_lookahead": true
+      },
+      {
+        "fold": 13,
+        "train_size": 252,
+        "test_size": 60,
+        "train_start": "2019-06-28 00:00:00",
+        "train_end": "2020-06-26 00:00:00",
+        "test_start": "2020-06-29 00:00:00",
+        "test_end": "2020-09-22 00:00:00",
+        "no_lookahead": true
+      },
+      {
+        "fold": 14,
+        "train_size": 252,
+        "test_size": 60,
+        "train_start": "2019-09-24 00:00:00",
+        "train_end": "2020-09-22 00:00:00",
+        "test_start": "2020-09-23 00:00:00",
+        "test_end": "2020-12-16 00:00:00",
+        "no_lookahead": true
+      },
+      {
+        "fold": 15,
+        "train_size": 252,
+        "test_size": 60,
+        "train_start": "2019-12-18 00:00:00",
+        "train_end": "2020-12-16 00:00:00",
+        "test_start": "2020-12-17 00:00:00",
+        "test_end": "2021-03-16 00:00:00",
+        "no_lookahead": true
+      },
+      {
+        "fold": 16,
+        "train_size": 252,
+        "test_size": 60,
+        "train_start": "2020-03-17 00:00:00",
+        "train_end": "2021-03-16 00:00:00",
+        "test_start": "2021-03-17 00:00:00",
+        "test_end": "2021-06-10 00:00:00",
+        "no_lookahead": true
+      },
+      {
+        "fold": 17,
+        "train_size": 252,
+        "test_size": 60,
+        "train_start": "2020-06-11 00:00:00",
+        "train_end": "2021-06-10 00:00:00",
+        "test_start": "2021-06-11 00:00:00",
+        "test_end": "2021-09-03 00:00:00",
+        "no_lookahead": true
+      },
+      {
+        "fold": 18,
+        "train_size": 252,
+        "test_size": 60,
+        "train_start": "2020-09-04 00:00:00",
+        "train_end": "2021-09-03 00:00:00",
+        "test_start": "2021-09-07 00:00:00",
+        "test_end": "2021-11-30 00:00:00",
+        "no_lookahead": true
+      },
+      {
+        "fold": 19,
+        "train_size": 252,
+        "test_size": 60,
+        "train_start": "2020-12-01 00:00:00",
+        "train_end": "2021-11-30 00:00:00",
+        "test_start": "2021-12-01 00:00:00",
+        "test_end": "2022-02-25 00:00:00",
+        "no_lookahead": true
+      },
+      {
+        "fold": 20,
+        "train_size": 252,
+        "test_size": 60,
+        "train_start": "2021-03-01 00:00:00",
+        "train_end": "2022-02-25 00:00:00",
+        "test_start": "2022-02-28 00:00:00",
+        "test_end": "2022-05-23 00:00:00",
+        "no_lookahead": true
+      },
+      {
+        "fold": 21,
+        "train_size": 252,
+        "test_size": 60,
+        "train_start": "2021-05-25 00:00:00",
+        "train_end": "2022-05-23 00:00:00",
+        "test_start": "2022-05-24 00:00:00",
+        "test_end": "2022-08-18 00:00:00",
+        "no_lookahead": true
+      },
+      {
+        "fold": 22,
+        "train_size": 252,
+        "test_size": 60,
+        "train_start": "2021-08-19 00:00:00",
+        "train_end": "2022-08-18 00:00:00",
+        "test_start": "2022-08-19 00:00:00",
+        "test_end": "2022-11-11 00:00:00",
+        "no_lookahead": true
+      }
+    ],
+    "all_no_lookahead": true
+  },
+  "stacking_meta": {
+    "model_name": "Stacking",
+    "prediction_type": "MultiPeriodPortfolio"
+  },
+  "benchmark_meta": {
+    "model_name": "EqualWeighted",
+    "prediction_type": "MultiPeriodPortfolio"
+  },
+  "comparison": [
+    {
+      "Metric": "annualized_mean",
+      "Stacking": 0.11377568812905246,
+      "EqualWeighted": 0.19429777777521243,
+      "Difference": -0.08052208964615996
+    },
+    {
+      "Metric": "annualized_std",
+      "Stacking": 0.17711827822082002,
+      "EqualWeighted": 0.2041803252483402,
+      "Difference": -0.027062047027520186
+    },
+    {
+      "Metric": "sharpe_ratio",
+      "Stacking": 0.6423712406869947,
+      "EqualWeighted": 0.9515989238379954,
+      "Difference": -0.3092276831510007
+    },
+    {
+      "Metric": "max_drawdown",
+      "Stacking": 0.2990935655787397,
+      "EqualWeighted": 0.34695547386067566,
+      "Difference": -0.04786190828193598
+    },
+    {
+      "Metric": "cvar",
+      "Stacking": 0.02689537604551389,
+      "EqualWeighted": 0.030968182614964108,
+      "Difference": -0.004072806569450218
+    },
+    {
+      "Metric": "sortino_ratio",
+      "Stacking": 0.05588382768979554,
+      "EqualWeighted": 0.0830569360484307,
+      "Difference": -0.027173108358635165
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "library_versions": {
+    "python": "3.12.12",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "skfolio": "0.6.0",
+    "scikit-learn": "1.5.1",
+    "scipy": "1.14.1",
+    "cvxpy": "1.7.5",
+    "matplotlib": "3.10.8",
+    "seaborn": "0.13.2"
+  },
+  "data_metadata": {
+    "n_observations": 8312,
+    "n_assets": 20,
+    "start_date": "1990-01-03 00:00:00",
+    "end_date": "2022-12-28 00:00:00"
+  },
+  "cpcv_defaults": {
+    "n_folds": 10,
+    "n_test_folds": 8,
+    "purge_td": "N/A",
+    "embargo_td": "N/A"
+  },
+  "cv_results": {
+    "Naive_KFold": {
+      "success": false,
+      "error": "`cross_val_predict` only works with cross-validation setting `shuffle=False`"
+    },
+    "WalkForward": {
+      "optimizer_metrics": {
+        "annualized_mean": 0.15999510560790547,
+        "annualized_std": 0.158281782234328,
+        "sharpe_ratio": 1.0108245140368775,
+        "max_drawdown": 0.3579176912920299
+      },
+      "benchmark_metrics": {
+        "annualized_mean": 0.18819747752824617,
+        "annualized_std": 0.18860336773236192,
+        "sharpe_ratio": 0.9978479164555973,
+        "max_drawdown": 0.5622820035147882
+      },
+      "success": true
+    },
+    "CPCV": {
+      "optimizer_metrics": {},
+      "benchmark_metrics": {},
+      "success": true
+    }
+  },
+  "comparison": [
+    {
+      "CV_Scheme": "WalkForward",
+      "Model": "MeanRisk(CVaR)",
+      "Sharpe_Ratio": 1.0108245140368775,
+      "Annualized_Mean": 0.15999510560790547,
+      "Annualized_Std": 0.158281782234328
+    },
+    {
+      "CV_Scheme": "WalkForward",
+      "Model": "EqualWeighted",
+      "Sharpe_Ratio": 0.9978479164555973,
+      "Annualized_Mean": 0.18819747752824617,
+      "Annualized_Std": 0.18860336773236192
+    },
+    {
+      "CV_Scheme": "CPCV",
+      "Model": "MeanRisk(CVaR)",
+      "Sharpe_Ratio": NaN,
+      "Annualized_Mean": NaN,
+      "Annualized_Std": NaN
+    },
+    {
+      "CV_Scheme": "CPCV",
+      "Model": "EqualWeighted",
+      "Sharpe_Ratio": NaN,
+      "Annualized_Mean": NaN,
+      "Annualized_Std": NaN
+    }
+  ],
+  "leakage": []
+}

@@ -1,0 +1,1504 @@
+{
+  "library_versions": {
+    "python": "3.12.12",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "skfolio": "0.6.0",
+    "scikit-learn": "1.5.1",
+    "scipy": "1.14.1",
+    "cvxpy": "1.7.5",
+    "matplotlib": "3.10.8",
+    "seaborn": "0.13.2"
+  },
+  "data_metadata": {
+    "start_date": "1990-01-02 00:00:00",
+    "end_date": "2022-12-28 00:00:00",
+    "n_observations": 8313,
+    "n_assets": 20,
+    "tickers": [
+      "AAPL",
+      "AMD",
+      "BAC",
+      "BBY",
+      "CVX",
+      "GE",
+      "HD",
+      "JNJ",
+      "JPM",
+      "KO",
+      "LLY",
+      "MRK",
+      "MSFT",
+      "PEP",
+      "PFE",
+      "PG",
+      "RRC",
+      "UNH",
+      "WMT",
+      "XOM"
+    ],
+    "missing_values_per_asset": {
+      "AAPL": 0,
+      "AMD": 0,
+      "BAC": 0,
+      "BBY": 0,
+      "CVX": 0,
+      "GE": 0,
+      "HD": 0,
+      "JNJ": 0,
+      "JPM": 0,
+      "KO": 0,
+      "LLY": 0,
+      "MRK": 0,
+      "MSFT": 0,
+      "PEP": 0,
+      "PFE": 0,
+      "PG": 0,
+      "RRC": 0,
+      "UNH": 0,
+      "WMT": 0,
+      "XOM": 0
+    },
+    "total_missing": 0
+  },
+  "return_metadata": {
+    "return_type": "simple",
+    "formula": "(P_t - P_{t-1}) / P_{t-1}",
+    "first_row_handling": "dropped",
+    "n_return_observations": 8312,
+    "returns_start_date": "1990-01-03 00:00:00",
+    "returns_end_date": "2022-12-28 00:00:00"
+  },
+  "split_metadata": {
+    "train_rows": 6649,
+    "test_rows": 1663,
+    "train_start": "1990-01-03 00:00:00",
+    "train_end": "2016-05-20 00:00:00",
+    "test_start": "2016-05-23 00:00:00",
+    "test_end": "2022-12-28 00:00:00"
+  },
+  "optimizer_config": {
+    "risk_measure": "VARIANCE",
+    "objective_function": "MINIMIZE_RISK",
+    "efficient_frontier_size": 100,
+    "l2_coef": 0.01,
+    "aapl_max_weight": 0.2,
+    "budget_constraint": "w'1 = 1 (default)",
+    "long_only": "True (default)",
+    "solver": "Clarabel (default)"
+  },
+  "fit_metadata": {
+    "fit_date": "2026-03-02 18:58:32.490313"
+  },
+  "performance_summary": {
+    "n_portfolios": 100,
+    "dominance_rate": 0.0,
+    "mean_return_diff_avg": -0.005875586809135144,
+    "mean_return_diff_std": 0.0018308035517405224,
+    "annualization_factor": 252
+  },
+  "train_metrics": [
+    {
+      "portfolio_idx": 0,
+      "annualized_mean": 0.182031082483792,
+      "annualized_std": 0.18521750615979762,
+      "sharpe_ratio": 0.9827963147648877,
+      "max_drawdown": 0.5454579496622989
+    },
+    {
+      "portfolio_idx": 1,
+      "annualized_mean": 0.1822143883042052,
+      "annualized_std": 0.18529161353211193,
+      "sharpe_ratio": 0.9833925283004056,
+      "max_drawdown": 0.5453410950339315
+    },
+    {
+      "portfolio_idx": 2,
+      "annualized_mean": 0.1823985740225628,
+      "annualized_std": 0.18536617428334587,
+      "sharpe_ratio": 0.9839906052317459,
+      "max_drawdown": 0.5452185495356514
+    },
+    {
+      "portfolio_idx": 3,
+      "annualized_mean": 0.18258277256001829,
+      "annualized_std": 0.18544109112648488,
+      "sharpe_ratio": 0.9845863797009423,
+      "max_drawdown": 0.5450958816843929
+    },
+    {
+      "portfolio_idx": 4,
+      "annualized_mean": 0.18276697060632863,
+      "annualized_std": 0.18551636294822516,
+      "sharpe_ratio": 0.985179785231862,
+      "max_drawdown": 0.5449732022698659
+    },
+    {
+      "portfolio_idx": 5,
+      "annualized_mean": 0.18295116831566305,
+      "annualized_std": 0.18559198976580105,
+      "sharpe_ratio": 0.9857708220410242,
+      "max_drawdown": 0.544850533105206
+    },
+    {
+      "portfolio_idx": 6,
+      "annualized_mean": 0.1831357832192944,
+      "annualized_std": 0.18566813841507762,
+      "sharpe_ratio": 0.9863608521235782,
+      "max_drawdown": 0.5447247616661088
+    },
+    {
+      "portfolio_idx": 7,
+      "annualized_mean": 0.18331972358705909,
+      "annualized_std": 0.18574439464461126,
+      "sharpe_ratio": 0.9869461952690882,
+      "max_drawdown": 0.544603392434206
+    },
+    {
+      "portfolio_idx": 8,
+      "annualized_mean": 0.18350382231816337,
+      "annualized_std": 0.18582106315920402,
+      "sharpe_ratio": 0.9875297191736798,
+      "max_drawdown": 0.5444813591669249
+    },
+    {
+      "portfolio_idx": 9,
+      "annualized_mean": 0.18368802329595582,
+      "annualized_std": 0.1858981215481491,
+      "sharpe_ratio": 0.9881112394585394,
+      "max_drawdown": 0.5443586853830089
+    },
+    {
+      "portfolio_idx": 10,
+      "annualized_mean": 0.18387222311680865,
+      "annualized_std": 0.18597553271932427,
+      "sharpe_ratio": 0.9886903961410346,
+      "max_drawdown": 0.5442360016913015
+    },
+    {
+      "portfolio_idx": 11,
+      "annualized_mean": 0.18405642185372084,
+      "annualized_std": 0.18605329631351294,
+      "sharpe_ratio": 0.9892671911793101,
+      "max_drawdown": 0.5441133145579662
+    },
+    {
+      "portfolio_idx": 12,
+      "annualized_mean": 0.1842406196624892,
+      "annualized_std": 0.1861314119488228,
+      "sharpe_ratio": 0.9898416271249612,
+      "max_drawdown": 0.5439906285078755
+    },
+    {
+      "portfolio_idx": 13,
+      "annualized_mean": 0.184424816727149,
+      "annualized_std": 0.18620987922672516,
+      "sharpe_ratio": 0.9904137067969272,
+      "max_drawdown": 0.5438679465173384
+    },
+    {
+      "portfolio_idx": 14,
+      "annualized_mean": 0.18460901324515835,
+      "annualized_std": 0.18628869776649817,
+      "sharpe_ratio": 0.9909834330183294,
+      "max_drawdown": 0.543745270222455
+    },
+    {
+      "portfolio_idx": 15,
+      "annualized_mean": 0.18479320938985064,
+      "annualized_std": 0.1863678671791339,
+      "sharpe_ratio": 0.9915508085534417,
+      "max_drawdown": 0.5436226003741558
+    },
+    {
+      "portfolio_idx": 16,
+      "annualized_mean": 0.1849774053106978,
+      "annualized_std": 0.18644738707762362,
+      "sharpe_ratio": 0.9921158360545229,
+      "max_drawdown": 0.5434999370888769
+    },
+    {
+      "portfolio_idx": 17,
+      "annualized_mean": 0.1851616011286358,
+      "annualized_std": 0.1865272570765514,
+      "sharpe_ratio": 0.9926785180390277,
+      "max_drawdown": 0.5433772800226047
+    },
+    {
+      "portfolio_idx": 18,
+      "annualized_mean": 0.18534579693943987,
+      "annualized_std": 0.18660747678985465,
+      "sharpe_ratio": 0.9932388569197814,
+      "max_drawdown": 0.5432546285826838
+    },
+    {
+      "portfolio_idx": 19,
+      "annualized_mean": 0.18552999281534543,
+      "annualized_std": 0.1866880458293252,
+      "sharpe_ratio": 0.9937968550217807,
+      "max_drawdown": 0.5431319820299816
+    },
+    {
+      "portfolio_idx": 20,
+      "annualized_mean": 0.18571418880874327,
+      "annualized_std": 0.18676896380292676,
+      "sharpe_ratio": 0.9943525146110653,
+      "max_drawdown": 0.5430093395709292
+    },
+    {
+      "portfolio_idx": 21,
+      "annualized_mean": 0.18589838495558417,
+      "annualized_std": 0.18685023031364817,
+      "sharpe_ratio": 0.9949058379191387,
+      "max_drawdown": 0.5428867004134479
+    },
+    {
+      "portfolio_idx": 22,
+      "annualized_mean": 0.18608258127929536,
+      "annualized_std": 0.18693184495773768,
+      "sharpe_ratio": 0.9954568271733779,
+      "max_drawdown": 0.5427640638185443
+    },
+    {
+      "portfolio_idx": 23,
+      "annualized_mean": 0.18626677779237286,
+      "annualized_std": 0.18701380732571787,
+      "sharpe_ratio": 0.9960054846001615,
+      "max_drawdown": 0.5426414290920714
+    },
+    {
+      "portfolio_idx": 24,
+      "annualized_mean": 0.18645097450008546,
+      "annualized_std": 0.18709611700042475,
+      "sharpe_ratio": 0.9965518124551039,
+      "max_drawdown": 0.5425187956237845
+    },
+    {
+      "portfolio_idx": 25,
+      "annualized_mean": 0.18663517140182595,
+      "annualized_std": 0.18717877355771095,
+      "sharpe_ratio": 0.997095813026484,
+      "max_drawdown": 0.5423961628749652
+    },
+    {
+      "portfolio_idx": 26,
+      "annualized_mean": 0.18681936849283926,
+      "annualized_std": 0.18726177656632312,
+      "sharpe_ratio": 0.9976374886450616,
+      "max_drawdown": 0.5422735303788082
+    },
+    {
+      "portfolio_idx": 27,
+      "annualized_mean": 0.18700356576548713,
+      "annualized_std": 0.18734512558804967,
+      "sharpe_ratio": 0.9981768416899536,
+      "max_drawdown": 0.542150897734917
+    },
+    {
+      "portfolio_idx": 28,
+      "annualized_mean": 0.1871877632102262,
+      "annualized_std": 0.18742882017790705,
+      "sharpe_ratio": 0.9987138745927545,
+      "max_drawdown": 0.54202826460239
+    },
+    {
+      "portfolio_idx": 29,
+      "annualized_mean": 0.18737196081635826,
+      "annualized_std": 0.18751285988435182,
+      "sharpe_ratio": 0.9992485898402891,
+      "max_drawdown": 0.5419056306921415
+    },
+    {
+      "portfolio_idx": 30,
+      "annualized_mean": 0.18755615857259067,
+      "annualized_std": 0.18759724424947702,
+      "sharpe_ratio": 0.9997809899764214,
+      "max_drawdown": 0.5417829957591453
+    },
+    {
+      "portfolio_idx": 31,
+      "annualized_mean": 0.1877403564674493,
+      "annualized_std": 0.18768197280917653,
+      "sharpe_ratio": 1.0003110776032396,
+      "max_drawdown": 0.5416603595948573
+    },
+    {
+      "portfolio_idx": 32,
+      "annualized_mean": 0.18792455448957288,
+      "annualized_std": 0.1877670450932718,
+      "sharpe_ratio": 1.0008388553817995,
+      "max_drawdown": 0.5415377220198905
+    },
+    {
+      "portfolio_idx": 33,
+      "annualized_mean": 0.1881087526279178,
+      "annualized_std": 0.1878524606256015,
+      "sharpe_ratio": 1.001364326032583,
+      "max_drawdown": 0.5414150828769038
+    },
+    {
+      "portfolio_idx": 34,
+      "annualized_mean": 0.18829295087190115,
+      "annualized_std": 0.1879382189243333,
+      "sharpe_ratio": 1.0018874923344394,
+      "max_drawdown": 0.5412924420224838
+    },
+    {
+      "portfolio_idx": 35,
+      "annualized_mean": 0.1884771492114321,
+      "annualized_std": 0.1880243195008766,
+      "sharpe_ratio": 1.0024083571303837,
+      "max_drawdown": 0.5411697993250559
+    },
+    {
+      "portfolio_idx": 36,
+      "annualized_mean": 0.18866134763704523,
+      "annualized_std": 0.18811076186255793,
+      "sharpe_ratio": 1.0029269233138802,
+      "max_drawdown": 0.5410471546457387
+    },
+    {
+      "portfolio_idx": 37,
+      "annualized_mean": 0.18884554613981117,
+      "annualized_std": 0.18819754551096401,
+      "sharpe_ratio": 1.003443193837028,
+      "max_drawdown": 0.5409245078384668
+    },
+    {
+      "portfolio_idx": 38,
+      "annualized_mean": 0.18902974471969997,
+      "annualized_std": 0.18828467006562757,
+      "sharpe_ratio": 1.0039571710953032,
+      "max_drawdown": 0.5408018584297309
+    },
+    {
+      "portfolio_idx": 39,
+      "annualized_mean": 0.18921394410125353,
+      "annualized_std": 0.18837214640056898,
+      "sharpe_ratio": 1.004468801342288,
+      "max_drawdown": 0.5406791802727557
+    },
+    {
+      "portfolio_idx": 40,
+      "annualized_mean": 0.18939814347017378,
+      "annualized_std": 0.18845996302887932,
+      "sharpe_ratio": 1.0049781419152177,
+      "max_drawdown": 0.5405565028974744
+    },
+    {
+      "portfolio_idx": 41,
+      "annualized_mean": 0.18958234282801628,
+      "annualized_std": 0.1885481194687071,
+      "sharpe_ratio": 1.0054851958334214,
+      "max_drawdown": 0.5404338262372304
+    },
+    {
+      "portfolio_idx": 42,
+      "annualized_mean": 0.1897665421761832,
+      "annualized_std": 0.18863661523930747,
+      "sharpe_ratio": 1.0059899661337872,
+      "max_drawdown": 0.5403111502207163
+    },
+    {
+      "portfolio_idx": 43,
+      "annualized_mean": 0.18995074151593772,
+      "annualized_std": 0.18872544986031758,
+      "sharpe_ratio": 1.0064924558745363,
+      "max_drawdown": 0.540188474775182
+    },
+    {
+      "portfolio_idx": 44,
+      "annualized_mean": 0.19013494084841925,
+      "annualized_std": 0.18881462285185843,
+      "sharpe_ratio": 1.00699266813459,
+      "max_drawdown": 0.5400657998272367
+    },
+    {
+      "portfolio_idx": 45,
+      "annualized_mean": 0.1903191401746549,
+      "annualized_std": 0.18890413373430923,
+      "sharpe_ratio": 1.007490606014667,
+      "max_drawdown": 0.5399431253042408
+    },
+    {
+      "portfolio_idx": 46,
+      "annualized_mean": 0.19050333949557005,
+      "annualized_std": 0.1889939820281455,
+      "sharpe_ratio": 1.0079862726380344,
+      "max_drawdown": 0.5398204511353111
+    },
+    {
+      "portfolio_idx": 47,
+      "annualized_mean": 0.1906875388119986,
+      "annualized_std": 0.18908416725379798,
+      "sharpe_ratio": 1.0084796711511466,
+      "max_drawdown": 0.5396977772520954
+    },
+    {
+      "portfolio_idx": 48,
+      "annualized_mean": 0.19087173812469085,
+      "annualized_std": 0.18917468893151732,
+      "sharpe_ratio": 1.0089708047242403,
+      "max_drawdown": 0.5395751035893634
+    },
+    {
+      "portfolio_idx": 49,
+      "annualized_mean": 0.19105593743432114,
+      "annualized_std": 0.1892655465812547,
+      "sharpe_ratio": 1.009459676551843,
+      "max_drawdown": 0.5394524300854195
+    },
+    {
+      "portfolio_idx": 50,
+      "annualized_mean": 0.19124013674149437,
+      "annualized_std": 0.1893567397225522,
+      "sharpe_ratio": 1.0099462898532248,
+      "max_drawdown": 0.5393297566824438
+    },
+    {
+      "portfolio_idx": 51,
+      "annualized_mean": 0.1914243360467784,
+      "annualized_std": 0.18944826787488736,
+      "sharpe_ratio": 1.010430647870563,
+      "max_drawdown": 0.5392070833263269
+    },
+    {
+      "portfolio_idx": 52,
+      "annualized_mean": 0.1916085353505762,
+      "annualized_std": 0.1895401305554234,
+      "sharpe_ratio": 1.010912753880097,
+      "max_drawdown": 0.5390844099681349
+    },
+    {
+      "portfolio_idx": 53,
+      "annualized_mean": 0.1917927346534025,
+      "annualized_std": 0.18963232728319204,
+      "sharpe_ratio": 1.011392611171112,
+      "max_drawdown": 0.5389617365614461
+    },
+    {
+      "portfolio_idx": 54,
+      "annualized_mean": 0.1919769339556415,
+      "annualized_std": 0.1897248575755984,
+      "sharpe_ratio": 1.011870223063131,
+      "max_drawdown": 0.5388390630646676
+    },
+    {
+      "portfolio_idx": 55,
+      "annualized_mean": 0.19216113325754353,
+      "annualized_std": 0.18981772094731816,
+      "sharpe_ratio": 1.012345592911611,
+      "max_drawdown": 0.5387163894404354
+    },
+    {
+      "portfolio_idx": 56,
+      "annualized_mean": 0.19234533255949257,
+      "annualized_std": 0.18991091691540254,
+      "sharpe_ratio": 1.012818724081957,
+      "max_drawdown": 0.5385937156544363
+    },
+    {
+      "portfolio_idx": 57,
+      "annualized_mean": 0.1925295318617224,
+      "annualized_std": 0.19000444499422203,
+      "sharpe_ratio": 1.013289619974823,
+      "max_drawdown": 0.5384710416763157
+    },
+    {
+      "portfolio_idx": 58,
+      "annualized_mean": 0.19271373116446078,
+      "annualized_std": 0.1900983046974416,
+      "sharpe_ratio": 1.0137582840161665,
+      "max_drawdown": 0.5383483674790002
+    },
+    {
+      "portfolio_idx": 59,
+      "annualized_mean": 0.19289793046790338,
+      "annualized_std": 0.19019249553798656,
+      "sharpe_ratio": 1.0142247196571248,
+      "max_drawdown": 0.538225693038509
+    },
+    {
+      "portfolio_idx": 60,
+      "annualized_mean": 0.19308212977222503,
+      "annualized_std": 0.19028701702843884,
+      "sharpe_ratio": 1.0146889303717892,
+      "max_drawdown": 0.5381030183339752
+    },
+    {
+      "portfolio_idx": 61,
+      "annualized_mean": 0.19326632907759445,
+      "annualized_std": 0.1903818686800739,
+      "sharpe_ratio": 1.0151509196622486,
+      "max_drawdown": 0.5379803433472876
+    },
+    {
+      "portfolio_idx": 62,
+      "annualized_mean": 0.1934505283840483,
+      "annualized_std": 0.190477050002234,
+      "sharpe_ratio": 1.0156106910610987,
+      "max_drawdown": 0.5378576680619815
+    },
+    {
+      "portfolio_idx": 63,
+      "annualized_mean": 0.1936347276917754,
+      "annualized_std": 0.19057256050547403,
+      "sharpe_ratio": 1.0160682481159895,
+      "max_drawdown": 0.5377349924653183
+    },
+    {
+      "portfolio_idx": 64,
+      "annualized_mean": 0.19381892700082878,
+      "annualized_std": 0.19066839969795438,
+      "sharpe_ratio": 1.0165235944071764,
+      "max_drawdown": 0.5376123165456543
+    },
+    {
+      "portfolio_idx": 65,
+      "annualized_mean": 0.1940031263112791,
+      "annualized_std": 0.19076456708756925,
+      "sharpe_ratio": 1.0169767335368063,
+      "max_drawdown": 0.5374896402936415
+    },
+    {
+      "portfolio_idx": 66,
+      "annualized_mean": 0.19418732562317498,
+      "annualized_std": 0.19086106218097224,
+      "sharpe_ratio": 1.0174276691337325,
+      "max_drawdown": 0.5373669637014062
+    },
+    {
+      "portfolio_idx": 67,
+      "annualized_mean": 0.19437152493655693,
+      "annualized_std": 0.19095788448420936,
+      "sharpe_ratio": 1.0178764048500435,
+      "max_drawdown": 0.5372442867627676
+    },
+    {
+      "portfolio_idx": 68,
+      "annualized_mean": 0.19455572425145282,
+      "annualized_std": 0.1910550335024227,
+      "sharpe_ratio": 1.0183229443624457,
+      "max_drawdown": 0.5371216094729365
+    },
+    {
+      "portfolio_idx": 69,
+      "annualized_mean": 0.19473992356788014,
+      "annualized_std": 0.19115250873992198,
+      "sharpe_ratio": 1.018767291371724,
+      "max_drawdown": 0.5369989318283217
+    },
+    {
+      "portfolio_idx": 70,
+      "annualized_mean": 0.1949241228858477,
+      "annualized_std": 0.1912503097002024,
+      "sharpe_ratio": 1.019209449602483,
+      "max_drawdown": 0.5368762538264416
+    },
+    {
+      "portfolio_idx": 71,
+      "annualized_mean": 0.19510832220535612,
+      "annualized_std": 0.19134843588596223,
+      "sharpe_ratio": 1.0196494228028845,
+      "max_drawdown": 0.5367535754658208
+    },
+    {
+      "portfolio_idx": 72,
+      "annualized_mean": 0.19529252152639962,
+      "annualized_std": 0.1914468867991124,
+      "sharpe_ratio": 1.0200872147444344,
+      "max_drawdown": 0.5366308967458
+    },
+    {
+      "portfolio_idx": 73,
+      "annualized_mean": 0.19547672084896575,
+      "annualized_std": 0.19154566194076017,
+      "sharpe_ratio": 1.0205228292218977,
+      "max_drawdown": 0.5365082176664355
+    },
+    {
+      "portfolio_idx": 74,
+      "annualized_mean": 0.19566092017303946,
+      "annualized_std": 0.1916447608114198,
+      "sharpe_ratio": 1.020956270052024,
+      "max_drawdown": 0.5363855382286773
+    },
+    {
+      "portfolio_idx": 75,
+      "annualized_mean": 0.19584511949859723,
+      "annualized_std": 0.19174418291060583,
+      "sharpe_ratio": 1.0213875410755138,
+      "max_drawdown": 0.5362628584336471
+    },
+    {
+      "portfolio_idx": 76,
+      "annualized_mean": 0.19602931882561683,
+      "annualized_std": 0.1918439277374049,
+      "sharpe_ratio": 1.021816646153851,
+      "max_drawdown": 0.5361401782834134
+    },
+    {
+      "portfolio_idx": 77,
+      "annualized_mean": 0.1962135181540689,
+      "annualized_std": 0.19194399478996726,
+      "sharpe_ratio": 1.0222435891717974,
+      "max_drawdown": 0.5360174977800947
+    },
+    {
+      "portfolio_idx": 78,
+      "annualized_mean": 0.19639771748392362,
+      "annualized_std": 0.1920443835658921,
+      "sharpe_ratio": 1.0226683740352025,
+      "max_drawdown": 0.5358948169263775
+    },
+    {
+      "portfolio_idx": 79,
+      "annualized_mean": 0.19658191681514875,
+      "annualized_std": 0.19214509356206216,
+      "sharpe_ratio": 1.023091004671704,
+      "max_drawdown": 0.5357721357251686
+    },
+    {
+      "portfolio_idx": 80,
+      "annualized_mean": 0.19676611614771142,
+      "annualized_std": 0.19224612427477808,
+      "sharpe_ratio": 1.023511485029851,
+      "max_drawdown": 0.5356494541797487
+    },
+    {
+      "portfolio_idx": 81,
+      "annualized_mean": 0.19695031548157665,
+      "annualized_std": 0.1923474751996611,
+      "sharpe_ratio": 1.023929819079443,
+      "max_drawdown": 0.5355267722935482
+    },
+    {
+      "portfolio_idx": 82,
+      "annualized_mean": 0.19713451481670824,
+      "annualized_std": 0.1924491458316743,
+      "sharpe_ratio": 1.024346010811251,
+      "max_drawdown": 0.5354040900701063
+    },
+    {
+      "portfolio_idx": 83,
+      "annualized_mean": 0.1973187141530703,
+      "annualized_std": 0.1925511356652392,
+      "sharpe_ratio": 1.0247600642362338,
+      "max_drawdown": 0.5352814075131755
+    },
+    {
+      "portfolio_idx": 84,
+      "annualized_mean": 0.19750291349062638,
+      "annualized_std": 0.1926534441941815,
+      "sharpe_ratio": 1.0251719833856534,
+      "max_drawdown": 0.5351587246266414
+    },
+    {
+      "portfolio_idx": 85,
+      "annualized_mean": 0.19768711282933987,
+      "annualized_std": 0.192756070911749,
+      "sharpe_ratio": 1.0255817723108107,
+      "max_drawdown": 0.5350360414144362
+    },
+    {
+      "portfolio_idx": 86,
+      "annualized_mean": 0.19787131216917414,
+      "annualized_std": 0.19285901531062652,
+      "sharpe_ratio": 1.0259894350827967,
+      "max_drawdown": 0.5349133578805652
+    },
+    {
+      "portfolio_idx": 87,
+      "annualized_mean": 0.1980555115100937,
+      "annualized_std": 0.19296227688326714,
+      "sharpe_ratio": 1.0263949757905673,
+      "max_drawdown": 0.5347906740297499
+    },
+    {
+      "portfolio_idx": 88,
+      "annualized_mean": 0.198239710852062,
+      "annualized_std": 0.193065855120446,
+      "sharpe_ratio": 1.026798398548455,
+      "max_drawdown": 0.5346679898641322
+    },
+    {
+      "portfolio_idx": 89,
+      "annualized_mean": 0.19842391019132619,
+      "annualized_std": 0.19316974990344493,
+      "sharpe_ratio": 1.0271997053912816,
+      "max_drawdown": 0.5345453145777039
+    },
+    {
+      "portfolio_idx": 90,
+      "annualized_mean": 0.19860810953145408,
+      "annualized_std": 0.19327396027598207,
+      "sharpe_ratio": 1.0275989028623163,
+      "max_drawdown": 0.5344226388716069
+    },
+    {
+      "portfolio_idx": 91,
+      "annualized_mean": 0.19879230887281915,
+      "annualized_std": 0.19337848569295701,
+      "sharpe_ratio": 1.0279959953169666,
+      "max_drawdown": 0.5342999617851274
+    },
+    {
+      "portfolio_idx": 92,
+      "annualized_mean": 0.1989765082153684,
+      "annualized_std": 0.19348332565623305,
+      "sharpe_ratio": 1.028390986874472,
+      "max_drawdown": 0.5341772834304637
+    },
+    {
+      "portfolio_idx": 93,
+      "annualized_mean": 0.19916070755905024,
+      "annualized_std": 0.19358847966577228,
+      "sharpe_ratio": 1.028783881679831,
+      "max_drawdown": 0.5340546039086917
+    },
+    {
+      "portfolio_idx": 94,
+      "annualized_mean": 0.19934490690381568,
+      "annualized_std": 0.19369394721982547,
+      "sharpe_ratio": 1.0291746839026255,
+      "max_drawdown": 0.5339319233109281
+    },
+    {
+      "portfolio_idx": 95,
+      "annualized_mean": 0.19952910624961745,
+      "annualized_std": 0.19379972781510466,
+      "sharpe_ratio": 1.0295633977359293,
+      "max_drawdown": 0.533809241719521
+    },
+    {
+      "portfolio_idx": 96,
+      "annualized_mean": 0.1997133055964107,
+      "annualized_std": 0.19390582094694167,
+      "sharpe_ratio": 1.0299500273953,
+      "max_drawdown": 0.5336865592090327
+    },
+    {
+      "portfolio_idx": 97,
+      "annualized_mean": 0.1998975049441522,
+      "annualized_std": 0.19401222610940888,
+      "sharpe_ratio": 1.030334577117962,
+      "max_drawdown": 0.5335638758470429
+    },
+    {
+      "portfolio_idx": 98,
+      "annualized_mean": 0.20008170429280153,
+      "annualized_std": 0.19411894279538955,
+      "sharpe_ratio": 1.0307170511622712,
+      "max_drawdown": 0.533441191694751
+    },
+    {
+      "portfolio_idx": 99,
+      "annualized_mean": 0.2002659036423191,
+      "annualized_std": 0.1942259704967948,
+      "sharpe_ratio": 1.0310974538063846,
+      "max_drawdown": 0.5333185068080422
+    }
+  ],
+  "test_metrics": [
+    {
+      "portfolio_idx": 0,
+      "annualized_mean": 0.1910298952125505,
+      "annualized_std": 0.18847300607123382,
+      "sharpe_ratio": 1.0135663413802096,
+      "max_drawdown": 0.3451947050915006
+    },
+    {
+      "portfolio_idx": 1,
+      "annualized_mean": 0.1911504686579309,
+      "annualized_std": 0.1885445042017696,
+      "sharpe_ratio": 1.013821481921173,
+      "max_drawdown": 0.345172052917729
+    },
+    {
+      "portfolio_idx": 2,
+      "annualized_mean": 0.19127155970070378,
+      "annualized_std": 0.1886167608793041,
+      "sharpe_ratio": 1.0140750949651738,
+      "max_drawdown": 0.34514884700040527
+    },
+    {
+      "portfolio_idx": 3,
+      "annualized_mean": 0.19139265757980065,
+      "annualized_std": 0.1886892368286433,
+      "sharpe_ratio": 1.01432737127244,
+      "max_drawdown": 0.34512562880697495
+    },
+    {
+      "portfolio_idx": 4,
+      "annualized_mean": 0.19151375441628696,
+      "annualized_std": 0.18876192194022667,
+      "sharpe_ratio": 1.014578324101466,
+      "max_drawdown": 0.345102408393508
+    },
+    {
+      "portfolio_idx": 5,
+      "annualized_mean": 0.19163484962095995,
+      "annualized_std": 0.1888348142154279,
+      "sharpe_ratio": 1.0148279617673557,
+      "max_drawdown": 0.34507918747872157
+    },
+    {
+      "portfolio_idx": 6,
+      "annualized_mean": 0.19175631051264888,
+      "annualized_std": 0.18890840471431322,
+      "sharpe_ratio": 1.0150755907480271,
+      "max_drawdown": 0.34505584023149505
+    },
+    {
+      "portfolio_idx": 7,
+      "annualized_mean": 0.19187722478892436,
+      "annualized_std": 0.18898151398318921,
+      "sharpe_ratio": 1.015322719903666,
+      "max_drawdown": 0.34503268929855396
+    },
+    {
+      "portfolio_idx": 8,
+      "annualized_mean": 0.19199825681967894,
+      "annualized_std": 0.18905494824885957,
+      "sharpe_ratio": 1.0155685349581276,
+      "max_drawdown": 0.34500949147662074
+    },
+    {
+      "portfolio_idx": 9,
+      "annualized_mean": 0.19211936732009446,
+      "annualized_std": 0.1891286917962135,
+      "sharpe_ratio": 1.0158129128662479,
+      "max_drawdown": 0.34498627036415336
+    },
+    {
+      "portfolio_idx": 10,
+      "annualized_mean": 0.19224047692063295,
+      "annualized_std": 0.1892026436829358,
+      "sharpe_ratio": 1.016055976695484,
+      "max_drawdown": 0.3449630480218749
+    },
+    {
+      "portfolio_idx": 11,
+      "annualized_mean": 0.19236158538679693,
+      "annualized_std": 0.18927680304811675,
+      "sharpe_ratio": 1.0162977305670995,
+      "max_drawdown": 0.34493982487593505
+    },
+    {
+      "portfolio_idx": 12,
+      "annualized_mean": 0.19248269254005293,
+      "annualized_std": 0.18935116918758466,
+      "sharpe_ratio": 1.0165381780630356,
+      "max_drawdown": 0.34491660121976886
+    },
+    {
+      "portfolio_idx": 13,
+      "annualized_mean": 0.19260379824472262,
+      "annualized_std": 0.18942574153685876,
+      "sharpe_ratio": 1.0167773222481775,
+      "max_drawdown": 0.3448933772596236
+    },
+    {
+      "portfolio_idx": 14,
+      "annualized_mean": 0.19272490244491253,
+      "annualized_std": 0.18950051969940407,
+      "sharpe_ratio": 1.0170151657136517,
+      "max_drawdown": 0.34487015313603786
+    },
+    {
+      "portfolio_idx": 15,
+      "annualized_mean": 0.19284600511322875,
+      "annualized_std": 0.1895755033733769,
+      "sharpe_ratio": 1.0172517106991954,
+      "max_drawdown": 0.34484692894995933
+    },
+    {
+      "portfolio_idx": 16,
+      "annualized_mean": 0.1929671062566478,
+      "annualized_std": 0.18965069233734536,
+      "sharpe_ratio": 1.017486959200778,
+      "max_drawdown": 0.34482370477222607
+    },
+    {
+      "portfolio_idx": 17,
+      "annualized_mean": 0.19308820590977502,
+      "annualized_std": 0.1897260864328538,
+      "sharpe_ratio": 1.0177209130285365,
+      "max_drawdown": 0.3448004806535166
+    },
+    {
+      "portfolio_idx": 18,
+      "annualized_mean": 0.19320930412534162,
+      "annualized_std": 0.1898016855362787,
+      "sharpe_ratio": 1.0179535739076015,
+      "max_drawdown": 0.3447772566286552
+    },
+    {
+      "portfolio_idx": 19,
+      "annualized_mean": 0.19333040096807513,
+      "annualized_std": 0.18987748954551525,
+      "sharpe_ratio": 1.0181849435171313,
+      "max_drawdown": 0.34475403272152366
+    },
+    {
+      "portfolio_idx": 20,
+      "annualized_mean": 0.19345149650872198,
+      "annualized_std": 0.1899534983664107,
+      "sharpe_ratio": 1.0184150235315161,
+      "max_drawdown": 0.34473080894795377
+    },
+    {
+      "portfolio_idx": 21,
+      "annualized_mean": 0.1935725908196555,
+      "annualized_std": 0.19002971190414045,
+      "sharpe_ratio": 1.0186438156434308,
+      "max_drawdown": 0.34470758531819873
+    },
+    {
+      "portfolio_idx": 22,
+      "annualized_mean": 0.19369368397010076,
+      "annualized_std": 0.1901061300535722,
+      "sharpe_ratio": 1.0188713215903011,
+      "max_drawdown": 0.34468436183760004
+    },
+    {
+      "portfolio_idx": 23,
+      "annualized_mean": 0.1938147760260316,
+      "annualized_std": 0.1901827527018943,
+      "sharpe_ratio": 1.019097543139626,
+      "max_drawdown": 0.34466113851002195
+    },
+    {
+      "portfolio_idx": 24,
+      "annualized_mean": 0.19393586704589968,
+      "annualized_std": 0.19025957971973076,
+      "sharpe_ratio": 1.0193224821140907,
+      "max_drawdown": 0.34463791533677113
+    },
+    {
+      "portfolio_idx": 25,
+      "annualized_mean": 0.19405695708068743,
+      "annualized_std": 0.19033661096344914,
+      "sharpe_ratio": 1.0195461403794392,
+      "max_drawdown": 0.34461469231847297
+    },
+    {
+      "portfolio_idx": 26,
+      "annualized_mean": 0.19417804617291623,
+      "annualized_std": 0.19041384627433405,
+      "sharpe_ratio": 1.019768519843662,
+      "max_drawdown": 0.3445914694555194
+    },
+    {
+      "portfolio_idx": 27,
+      "annualized_mean": 0.19429913435621954,
+      "annualized_std": 0.19049128547898675,
+      "sharpe_ratio": 1.0199896224525864,
+      "max_drawdown": 0.3445682467486341
+    },
+    {
+      "portfolio_idx": 28,
+      "annualized_mean": 0.19442022165507705,
+      "annualized_std": 0.1905689283900142,
+      "sharpe_ratio": 1.0202094501847694,
+      "max_drawdown": 0.34454502419937433
+    },
+    {
+      "portfolio_idx": 29,
+      "annualized_mean": 0.19454130808465012,
+      "annualized_std": 0.19064677480689454,
+      "sharpe_ratio": 1.0204280050459826,
+      "max_drawdown": 0.34452180181061215
+    },
+    {
+      "portfolio_idx": 30,
+      "annualized_mean": 0.19466239365061216,
+      "annualized_std": 0.1907248245168811,
+      "sharpe_ratio": 1.0206452890634723,
+      "max_drawdown": 0.3444985795870417
+    },
+    {
+      "portfolio_idx": 31,
+      "annualized_mean": 0.1947834783489078,
+      "annualized_std": 0.19080307729587592,
+      "sharpe_ratio": 1.0208613042800119,
+      "max_drawdown": 0.34447535753575265
+    },
+    {
+      "portfolio_idx": 32,
+      "annualized_mean": 0.1949045621653898,
+      "annualized_std": 0.19088153290924742,
+      "sharpe_ratio": 1.0210760527476226,
+      "max_drawdown": 0.3444521356669299
+    },
+    {
+      "portfolio_idx": 33,
+      "annualized_mean": 0.19502564507527742,
+      "annualized_std": 0.1909601911125844,
+      "sharpe_ratio": 1.0212895365207095,
+      "max_drawdown": 0.3444289139947474
+    },
+    {
+      "portfolio_idx": 34,
+      "annualized_mean": 0.1951467270427284,
+      "annualized_std": 0.19103905165291382,
+      "sharpe_ratio": 1.0215017576473189,
+      "max_drawdown": 0.3444056925387084
+    },
+    {
+      "portfolio_idx": 35,
+      "annualized_mean": 0.19526780801821159,
+      "annualized_std": 0.1911181142670516,
+      "sharpe_ratio": 1.021712718164232,
+      "max_drawdown": 0.34438247132450384
+    },
+    {
+      "portfolio_idx": 36,
+      "annualized_mean": 0.19538888794064613,
+      "annualized_std": 0.19119737868764036,
+      "sharpe_ratio": 1.021922420075923,
+      "max_drawdown": 0.344359250387849
+    },
+    {
+      "portfolio_idx": 37,
+      "annualized_mean": 0.19550996673304621,
+      "annualized_std": 0.1912768446401866,
+      "sharpe_ratio": 1.0221308653476724,
+      "max_drawdown": 0.3443360297762336
+    },
+    {
+      "portfolio_idx": 38,
+      "annualized_mean": 0.19563104452840932,
+      "annualized_std": 0.1913565120493253,
+      "sharpe_ratio": 1.0223380559841213,
+      "max_drawdown": 0.3443128095121269
+    },
+    {
+      "portfolio_idx": 39,
+      "annualized_mean": 0.19575214249401485,
+      "annualized_std": 0.1914363992663409,
+      "sharpe_ratio": 1.022544005446266,
+      "max_drawdown": 0.34428958556041184
+    },
+    {
+      "portfolio_idx": 40,
+      "annualized_mean": 0.19587324020610078,
+      "annualized_std": 0.19151648758192893,
+      "sharpe_ratio": 1.0227487078484983,
+      "max_drawdown": 0.3442663617131416
+    },
+    {
+      "portfolio_idx": 41,
+      "annualized_mean": 0.1959943376504434,
+      "annualized_std": 0.19159677674184467,
+      "sharpe_ratio": 1.0229521653932832,
+      "max_drawdown": 0.34424313797335504
+    },
+    {
+      "portfolio_idx": 42,
+      "annualized_mean": 0.1961154348168783,
+      "annualized_std": 0.19167726649502412,
+      "sharpe_ratio": 1.0231543802925078,
+      "max_drawdown": 0.3442199143430814
+    },
+    {
+      "portfolio_idx": 43,
+      "annualized_mean": 0.19623653169798175,
+      "annualized_std": 0.1917579565922112,
+      "sharpe_ratio": 1.0233553547678578,
+      "max_drawdown": 0.34419669082351156
+    },
+    {
+      "portfolio_idx": 44,
+      "annualized_mean": 0.19635762828920325,
+      "annualized_std": 0.19183884678599827,
+      "sharpe_ratio": 1.0235550910512188,
+      "max_drawdown": 0.3441734674150687
+    },
+    {
+      "portfolio_idx": 45,
+      "annualized_mean": 0.19647872458842092,
+      "annualized_std": 0.1919199368303479,
+      "sharpe_ratio": 1.0237535913848432,
+      "max_drawdown": 0.34415024411751294
+    },
+    {
+      "portfolio_idx": 46,
+      "annualized_mean": 0.19659982059561135,
+      "annualized_std": 0.19200122648024567,
+      "sharpe_ratio": 1.0239508580214138,
+      "max_drawdown": 0.3441270209300269
+    },
+    {
+      "portfolio_idx": 47,
+      "annualized_mean": 0.19672091631255523,
+      "annualized_std": 0.192082715491408,
+      "sharpe_ratio": 1.0241468932240012,
+      "max_drawdown": 0.34410379785130596
+    },
+    {
+      "portfolio_idx": 48,
+      "annualized_mean": 0.19684201174255248,
+      "annualized_std": 0.19216440362001724,
+      "sharpe_ratio": 1.02434169926593,
+      "max_drawdown": 0.34408057487962995
+    },
+    {
+      "portfolio_idx": 49,
+      "annualized_mean": 0.1969631068901702,
+      "annualized_std": 0.1922462906224971,
+      "sharpe_ratio": 1.0245352784306003,
+      "max_drawdown": 0.3440573520129353
+    },
+    {
+      "portfolio_idx": 50,
+      "annualized_mean": 0.19708420176100552,
+      "annualized_std": 0.19232837625531662,
+      "sharpe_ratio": 1.0247276330112387,
+      "max_drawdown": 0.3440341292488756
+    },
+    {
+      "portfolio_idx": 51,
+      "annualized_mean": 0.1972052963621017,
+      "annualized_std": 0.1924106602755048,
+      "sharpe_ratio": 1.0249187653102572,
+      "max_drawdown": 0.34401090658506134
+    },
+    {
+      "portfolio_idx": 52,
+      "annualized_mean": 0.1973263906986605,
+      "annualized_std": 0.19249314243718035,
+      "sharpe_ratio": 1.0251086776405942,
+      "max_drawdown": 0.3439876840182522
+    },
+    {
+      "portfolio_idx": 53,
+      "annualized_mean": 0.1974474847799961,
+      "annualized_std": 0.192575822497985,
+      "sharpe_ratio": 1.0252973723223333,
+      "max_drawdown": 0.3439644615460311
+    },
+    {
+      "portfolio_idx": 54,
+      "annualized_mean": 0.19756857861450022,
+      "annualized_std": 0.19265870021366904,
+      "sharpe_ratio": 1.0254848516853163,
+      "max_drawdown": 0.34394123916544805
+    },
+    {
+      "portfolio_idx": 55,
+      "annualized_mean": 0.19768967220780767,
+      "annualized_std": 0.1927417753365738,
+      "sharpe_ratio": 1.0256711180676512,
+      "max_drawdown": 0.34391801687297974
+    },
+    {
+      "portfolio_idx": 56,
+      "annualized_mean": 0.19781076557031854,
+      "annualized_std": 0.19282504762320202,
+      "sharpe_ratio": 1.0258561738144054,
+      "max_drawdown": 0.3438947946661255
+    },
+    {
+      "portfolio_idx": 57,
+      "annualized_mean": 0.19793185870982308,
+      "annualized_std": 0.19290851682669588,
+      "sharpe_ratio": 1.0260400212793095,
+      "max_drawdown": 0.3438715725416423
+    },
+    {
+      "portfolio_idx": 58,
+      "annualized_mean": 0.1980529516341778,
+      "annualized_std": 0.1929921826998233,
+      "sharpe_ratio": 1.0262226628227007,
+      "max_drawdown": 0.3438483504965083
+    },
+    {
+      "portfolio_idx": 59,
+      "annualized_mean": 0.19817404435132596,
+      "annualized_std": 0.19307604499491593,
+      "sharpe_ratio": 1.026404100811907,
+      "max_drawdown": 0.3438251285277704
+    },
+    {
+      "portfolio_idx": 60,
+      "annualized_mean": 0.19829513687002678,
+      "annualized_std": 0.19316010346441068,
+      "sharpe_ratio": 1.026584337622092,
+      "max_drawdown": 0.3438019066324067
+    },
+    {
+      "portfolio_idx": 61,
+      "annualized_mean": 0.19841622919783408,
+      "annualized_std": 0.1932443578595457,
+      "sharpe_ratio": 1.0267633756326662,
+      "max_drawdown": 0.3437786848079224
+    },
+    {
+      "portfolio_idx": 62,
+      "annualized_mean": 0.1985373213410897,
+      "annualized_std": 0.19332880792943755,
+      "sharpe_ratio": 1.0269412172321115,
+      "max_drawdown": 0.3437554630507111
+    },
+    {
+      "portfolio_idx": 63,
+      "annualized_mean": 0.19865841330832876,
+      "annualized_std": 0.1934134534255764,
+      "sharpe_ratio": 1.0271178648116666,
+      "max_drawdown": 0.34373224135888397
+    },
+    {
+      "portfolio_idx": 64,
+      "annualized_mean": 0.1987795051059504,
+      "annualized_std": 0.19349829409671848,
+      "sharpe_ratio": 1.0272933207700123,
+      "max_drawdown": 0.34370901972960793
+    },
+    {
+      "portfolio_idx": 65,
+      "annualized_mean": 0.19890059674096652,
+      "annualized_std": 0.19358332969188596,
+      "sharpe_ratio": 1.0274675875115058,
+      "max_drawdown": 0.3436857981603261
+    },
+    {
+      "portfolio_idx": 66,
+      "annualized_mean": 0.19902168821936725,
+      "annualized_std": 0.19366855995904964,
+      "sharpe_ratio": 1.0276406674446772,
+      "max_drawdown": 0.3436625766487246
+    },
+    {
+      "portfolio_idx": 67,
+      "annualized_mean": 0.19914277954731033,
+      "annualized_std": 0.19375398464597543,
+      "sharpe_ratio": 1.0278125629838335,
+      "max_drawdown": 0.3436393551925042
+    },
+    {
+      "portfolio_idx": 68,
+      "annualized_mean": 0.19926387073052487,
+      "annualized_std": 0.19383960349983803,
+      "sharpe_ratio": 1.0279832765479804,
+      "max_drawdown": 0.34361613378950145
+    },
+    {
+      "portfolio_idx": 69,
+      "annualized_mean": 0.1993849617744277,
+      "annualized_std": 0.19392541626732016,
+      "sharpe_ratio": 1.0281528105608484,
+      "max_drawdown": 0.34359291243765877
+    },
+    {
+      "portfolio_idx": 70,
+      "annualized_mean": 0.19950605268412974,
+      "annualized_std": 0.19401142269464117,
+      "sharpe_ratio": 1.0283211674507262,
+      "max_drawdown": 0.34356969113503183
+    },
+    {
+      "portfolio_idx": 71,
+      "annualized_mean": 0.19962714346444732,
+      "annualized_std": 0.19409762252758256,
+      "sharpe_ratio": 1.0284883496503363,
+      "max_drawdown": 0.34354646987978615
+    },
+    {
+      "portfolio_idx": 72,
+      "annualized_mean": 0.19974823411989873,
+      "annualized_std": 0.194184015511503,
+      "sharpe_ratio": 1.0286543595966895,
+      "max_drawdown": 0.34352324867019235
+    },
+    {
+      "portfolio_idx": 73,
+      "annualized_mean": 0.19986932465465018,
+      "annualized_std": 0.19427060139131988,
+      "sharpe_ratio": 1.0288191997308578,
+      "max_drawdown": 0.3435000275046383
+    },
+    {
+      "portfolio_idx": 74,
+      "annualized_mean": 0.19999041507288987,
+      "annualized_std": 0.19435737991177618,
+      "sharpe_ratio": 1.0289828724984391,
+      "max_drawdown": 0.343476806381572
+    },
+    {
+      "portfolio_idx": 75,
+      "annualized_mean": 0.20011150537804265,
+      "annualized_std": 0.19444435081692732,
+      "sharpe_ratio": 1.0291453803481854,
+      "max_drawdown": 0.34345358529961834
+    },
+    {
+      "portfolio_idx": 76,
+      "annualized_mean": 0.2002325955738242,
+      "annualized_std": 0.19453151385086023,
+      "sharpe_ratio": 1.0293067257335733,
+      "max_drawdown": 0.3434303642574179
+    },
+    {
+      "portfolio_idx": 77,
+      "annualized_mean": 0.20035368566326306,
+      "annualized_std": 0.19461886875705417,
+      "sharpe_ratio": 1.0294669111111099,
+      "max_drawdown": 0.34340714325377636
+    },
+    {
+      "portfolio_idx": 78,
+      "annualized_mean": 0.2004747756494117,
+      "annualized_std": 0.19470641527886032,
+      "sharpe_ratio": 1.029625938941405,
+      "max_drawdown": 0.3433839222875468
+    },
+    {
+      "portfolio_idx": 79,
+      "annualized_mean": 0.20059586553500305,
+      "annualized_std": 0.19479415315929305,
+      "sharpe_ratio": 1.029783811688463,
+      "max_drawdown": 0.3433607013576968
+    },
+    {
+      "portfolio_idx": 80,
+      "annualized_mean": 0.20071695532269707,
+      "annualized_std": 0.19488208214119232,
+      "sharpe_ratio": 1.0299405318200436,
+      "max_drawdown": 0.34333748046325124
+    },
+    {
+      "portfolio_idx": 81,
+      "annualized_mean": 0.20083804501486768,
+      "annualized_std": 0.19497020196710016,
+      "sharpe_ratio": 1.0300961018071761,
+      "max_drawdown": 0.34331425960333856
+    },
+    {
+      "portfolio_idx": 82,
+      "annualized_mean": 0.20095913461363302,
+      "annualized_std": 0.19505851237928312,
+      "sharpe_ratio": 1.0302505241241477,
+      "max_drawdown": 0.34329103877717215
+    },
+    {
+      "portfolio_idx": 83,
+      "annualized_mean": 0.20108022412105425,
+      "annualized_std": 0.19514701311987004,
+      "sharpe_ratio": 1.0304038012487524,
+      "max_drawdown": 0.34326781798401956
+    },
+    {
+      "portfolio_idx": 84,
+      "annualized_mean": 0.20120131353900658,
+      "annualized_std": 0.1952357039307806,
+      "sharpe_ratio": 1.0305559356619578,
+      "max_drawdown": 0.34324459722323336
+    },
+    {
+      "portfolio_idx": 85,
+      "annualized_mean": 0.2013224028692039,
+      "annualized_std": 0.19532458455374185,
+      "sharpe_ratio": 1.0307069298479004,
+      "max_drawdown": 0.3432213764942329
+    },
+    {
+      "portfolio_idx": 86,
+      "annualized_mean": 0.20144349211320864,
+      "annualized_std": 0.1954136547303001,
+      "sharpe_ratio": 1.030856786293827,
+      "max_drawdown": 0.34319815579650037
+    },
+    {
+      "portfolio_idx": 87,
+      "annualized_mean": 0.20156458127294044,
+      "annualized_std": 0.1955029142022124,
+      "sharpe_ratio": 1.0310055074905857,
+      "max_drawdown": 0.34317493512963526
+    },
+    {
+      "portfolio_idx": 88,
+      "annualized_mean": 0.2016856703483851,
+      "annualized_std": 0.19559236270970976,
+      "sharpe_ratio": 1.0311530959300226,
+      "max_drawdown": 0.3431517144930879
+    },
+    {
+      "portfolio_idx": 89,
+      "annualized_mean": 0.2018067600823546,
+      "annualized_std": 0.1956819994127626,
+      "sharpe_ratio": 1.0312995609610096,
+      "max_drawdown": 0.34312849428498865
+    },
+    {
+      "portfolio_idx": 90,
+      "annualized_mean": 0.20192784966383442,
+      "annualized_std": 0.19577182455291064,
+      "sharpe_ratio": 1.0314448982890283,
+      "max_drawdown": 0.343105274082641
+    },
+    {
+      "portfolio_idx": 91,
+      "annualized_mean": 0.20204893902550677,
+      "annualized_std": 0.19586183794100148,
+      "sharpe_ratio": 1.0315891096986898,
+      "max_drawdown": 0.34308205384276647
+    },
+    {
+      "portfolio_idx": 92,
+      "annualized_mean": 0.20217002818837856,
+      "annualized_std": 0.1959520393232123,
+      "sharpe_ratio": 1.0317321977696288,
+      "max_drawdown": 0.343058833569805
+    },
+    {
+      "portfolio_idx": 93,
+      "annualized_mean": 0.20229111717092516,
+      "annualized_std": 0.1960424284447929,
+      "sharpe_ratio": 1.0318741650759133,
+      "max_drawdown": 0.3430356132678791
+    },
+    {
+      "portfolio_idx": 94,
+      "annualized_mean": 0.20241220598940718,
+      "annualized_std": 0.19613300505018644,
+      "sharpe_ratio": 1.0320150141870004,
+      "max_drawdown": 0.3430123929408206
+    },
+    {
+      "portfolio_idx": 95,
+      "annualized_mean": 0.20253329465815373,
+      "annualized_std": 0.196223768883142,
+      "sharpe_ratio": 1.0321547476685624,
+      "max_drawdown": 0.3429891725921971
+    },
+    {
+      "portfolio_idx": 96,
+      "annualized_mean": 0.20265438318981382,
+      "annualized_std": 0.19631471968681916,
+      "sharpe_ratio": 1.0322933680831898,
+      "max_drawdown": 0.3429659522253447
+    },
+    {
+      "portfolio_idx": 97,
+      "annualized_mean": 0.20277547159556597,
+      "annualized_std": 0.19640585720385745,
+      "sharpe_ratio": 1.0324308779910634,
+      "max_drawdown": 0.34294273184336876
+    },
+    {
+      "portfolio_idx": 98,
+      "annualized_mean": 0.202896559885192,
+      "annualized_std": 0.1964971811763993,
+      "sharpe_ratio": 1.0325672799501784,
+      "max_drawdown": 0.34291951144920474
+    },
+    {
+      "portfolio_idx": 99,
+      "annualized_mean": 0.20301764806748324,
+      "annualized_std": 0.19658869134627474,
+      "sharpe_ratio": 1.0327025765174072,
+      "max_drawdown": 0.3428962910455717
+    }
+  ]
+}

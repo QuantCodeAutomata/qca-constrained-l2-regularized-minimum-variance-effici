@@ -1,0 +1,198 @@
+{
+  "library_versions": {
+    "python": "3.12.12",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "skfolio": "0.6.0",
+    "scikit-learn": "1.5.1",
+    "scipy": "1.14.1",
+    "cvxpy": "1.7.5",
+    "matplotlib": "3.10.8",
+    "seaborn": "0.13.2"
+  },
+  "data_metadata": {
+    "n_assets": 20,
+    "n_factors": 5,
+    "asset_tickers": [
+      "AAPL",
+      "AMD",
+      "BAC",
+      "BBY",
+      "CVX",
+      "GE",
+      "HD",
+      "JNJ",
+      "JPM",
+      "KO",
+      "LLY",
+      "MRK",
+      "MSFT",
+      "PEP",
+      "PFE",
+      "PG",
+      "RRC",
+      "UNH",
+      "WMT",
+      "XOM"
+    ],
+    "factor_names": [
+      "MTUM",
+      "QUAL",
+      "SIZE",
+      "USMV",
+      "VLUE"
+    ],
+    "aligned_start": "2014-01-03 00:00:00",
+    "aligned_end": "2022-12-28 00:00:00",
+    "n_aligned_observations": 2263,
+    "asset_dates_dropped": 6049,
+    "factor_dates_dropped": 0
+  },
+  "baseline_config": {
+    "risk_measure": "VARIANCE",
+    "objective_function": "MINIMIZE_RISK",
+    "l2_coef": 0.01,
+    "aapl_max_weight": 0.2,
+    "use_prior": false,
+    "prior_type": null
+  },
+  "prior_config": {
+    "risk_measure": "VARIANCE",
+    "objective_function": "MINIMIZE_RISK",
+    "l2_coef": 0.01,
+    "aapl_max_weight": 0.2,
+    "use_prior": true,
+    "prior_type": "FactorModel",
+    "loading_matrix_regressor": "Ridge(alpha=0.1)"
+  },
+  "baseline_results": {
+    "train_metrics": {
+      "annualized_mean": 0.16353732857003717,
+      "annualized_std": 0.17836475093608065,
+      "sharpe_ratio": 0.9168702207794572,
+      "max_drawdown": 0.34141192085060734
+    },
+    "test_metrics": {
+      "annualized_mean": 0.17021839460976848,
+      "annualized_std": 0.166281448606951,
+      "sharpe_ratio": 1.0236763994769102,
+      "max_drawdown": 0.14375367297394848
+    },
+    "weights": [
+      0.04954311036596083,
+      0.042127068970247906,
+      0.04569297102482377,
+      0.0476417110273162,
+      0.04696184798804229,
+      0.04759464064209538,
+      0.05067849786746174,
+      0.05388105014017014,
+      0.047396881561766746,
+      0.054345083133180656,
+      0.05256440295956515,
+      0.0533065806318289,
+      0.04946138806226757,
+      0.0535578249256647,
+      0.05314968400269656,
+      0.05450538035939639,
+      0.0429958789202908,
+      0.05001050152392163,
+      0.055338077159144634,
+      0.04924741873415783
+    ],
+    "weight_concentration": {
+      "herfindahl": 0.050281294909715946,
+      "effective_n_assets": 19.888111509371015
+    },
+    "validation": {
+      "weights_sum": 0.9999999999999998,
+      "weights_sum_valid": "True",
+      "all_non_negative": true,
+      "min_weight": 0.042127068970247906,
+      "max_weight": 0.055338077159144634,
+      "aapl_weight": 0.04954311036596083,
+      "aapl_constraint_valid": "True"
+    }
+  },
+  "prior_results": {
+    "train_metrics": {
+      "annualized_mean": 0.16279501094627988,
+      "annualized_std": 0.17881808734192292,
+      "sharpe_ratio": 0.9103945432264641,
+      "max_drawdown": 0.3430764712156449
+    },
+    "test_metrics": {
+      "annualized_mean": 0.1709485142232984,
+      "annualized_std": 0.16662595101776487,
+      "sharpe_ratio": 1.02594171663616,
+      "max_drawdown": 0.14373018414794064
+    },
+    "weights": [
+      0.04905621568486937,
+      0.04183170990846244,
+      0.046746859169694184,
+      0.04741232647325176,
+      0.04813499722852028,
+      0.04804328592287975,
+      0.05023323747594999,
+      0.053577559003524185,
+      0.04818832733183405,
+      0.05360833834320322,
+      0.0523216888709898,
+      0.052967310084140365,
+      0.049015272094546626,
+      0.05310506432310492,
+      0.053030391958758076,
+      0.05410215711956818,
+      0.0442220786137429,
+      0.04984611896992286,
+      0.05450323284793266,
+      0.050053828575104355
+    ],
+    "weight_concentration": {
+      "herfindahl": 0.05022586053713278,
+      "effective_n_assets": 19.910062053803617
+    },
+    "validation": {
+      "weights_sum": 1.0,
+      "weights_sum_valid": "True",
+      "all_non_negative": true,
+      "min_weight": 0.04183170990846244,
+      "max_weight": 0.05450323284793266,
+      "aapl_weight": 0.04905621568486937,
+      "aapl_constraint_valid": "True"
+    }
+  },
+  "comparison": [
+    {
+      "Metric": "Annualized Mean",
+      "Baseline (No Prior)": 0.17021839460976848,
+      "Prior-Enhanced (FactorModel)": 0.1709485142232984
+    },
+    {
+      "Metric": "Annualized Std",
+      "Baseline (No Prior)": 0.166281448606951,
+      "Prior-Enhanced (FactorModel)": 0.16662595101776487
+    },
+    {
+      "Metric": "Sharpe Ratio",
+      "Baseline (No Prior)": 1.0236763994769102,
+      "Prior-Enhanced (FactorModel)": 1.02594171663616
+    },
+    {
+      "Metric": "Max Drawdown",
+      "Baseline (No Prior)": 0.14375367297394848,
+      "Prior-Enhanced (FactorModel)": 0.14373018414794064
+    },
+    {
+      "Metric": "Herfindahl Index",
+      "Baseline (No Prior)": 0.050281294909715946,
+      "Prior-Enhanced (FactorModel)": 0.05022586053713278
+    },
+    {
+      "Metric": "Effective N Assets",
+      "Baseline (No Prior)": 19.888111509371015,
+      "Prior-Enhanced (FactorModel)": 19.910062053803617
+    }
+  ]
+}

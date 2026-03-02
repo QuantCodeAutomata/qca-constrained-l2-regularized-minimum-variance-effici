@@ -1,0 +1,5 @@
+CV_Scheme,Model,Sharpe_Ratio,Annualized_Mean,Annualized_Std
+WalkForward,MeanRisk(CVaR),1.0108245140368775,0.15999510560790547,0.158281782234328
+WalkForward,EqualWeighted,0.9978479164555973,0.18819747752824617,0.18860336773236192
+CPCV,MeanRisk(CVaR),,,
+CPCV,EqualWeighted,,,
